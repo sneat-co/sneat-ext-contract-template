@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "license": "MIT",
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "lint": "pnpm exec nx run-many -t lint",
     "test": "pnpm exec nx run-many -t test",
