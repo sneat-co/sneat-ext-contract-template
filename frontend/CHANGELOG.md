@@ -1,3 +1,10 @@
+## 0.0.40 (2026-12-07)
+
+### 🩹 Fixes
+
+- **deps:** update third-party non-major dependencies ([c6a4e9b](https://github.com/sneat-co/sneat-ext-contract-template/commit/c6a4e9b))
+- **deps:** update third-party non-major dependencies ([#64](https://github.com/sneat-co/sneat-ext-contract-template/pull/64))
+
 ## 0.0.39 (2026-11-27)
 
 ### 🩹 Fixes
