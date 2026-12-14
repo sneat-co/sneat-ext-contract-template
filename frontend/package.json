@@ -11,7 +11,7 @@
     "check:release-config": "pnpm exec nx run ext-template-contract:release-config"
   },
   "dependencies": {
-    "@angular/core": "22.3.2",
+    "@angular/core": "22.3.3",
     "@sneat/core": "0.27.58",
     "@sneat/data": "0.27.58",
     "@sneat/dto": "0.27.58",
@@ -22,11 +22,11 @@
   "devDependencies": {
     "@analogjs/vite-plugin-angular": "2.9.8",
     "@analogjs/vitest-angular": "2.9.8",
-    "@angular/common": "22.3.2",
-    "@angular/build": "22.3.0",
-    "@angular/compiler": "22.3.2",
-    "@angular/compiler-cli": "22.3.2",
-    "@angular/platform-browser": "22.3.2",
+    "@angular/common": "22.3.3",
+    "@angular/build": "22.3.1",
+    "@angular/compiler": "22.3.3",
+    "@angular/compiler-cli": "22.3.3",
+    "@angular/platform-browser": "22.3.3",
     "@eslint/js": "^10.0.0",
     "@nx/angular": "24.1.1",
     "@nx/eslint": "24.1.1",
