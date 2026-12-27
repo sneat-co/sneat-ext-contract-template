@@ -1,3 +1,32 @@
+## 0.0.41 (2026-12-27)
+
+### 🩹 Fixes
+
+- **deps:** update sneat-co dependencies to v0.27.54 ([f67a838](https://github.com/sneat-co/sneat-ext-contract-template/commit/f67a838))
+- **deps:** update sneat-co dependencies to v0.27.54 ([#66](https://github.com/sneat-co/sneat-ext-contract-template/pull/66))
+- **deps:** update sneat-co dependencies to v0.27.56 ([40d4fa7](https://github.com/sneat-co/sneat-ext-contract-template/commit/40d4fa7))
+- **deps:** update sneat-co dependencies to v0.27.56 ([#67](https://github.com/sneat-co/sneat-ext-contract-template/pull/67))
+- **deps:** update sneat-co dependencies to v0.27.58 ([71e1c37](https://github.com/sneat-co/sneat-ext-contract-template/commit/71e1c37))
+- **deps:** update sneat-co dependencies to v0.27.58 ([#68](https://github.com/sneat-co/sneat-ext-contract-template/pull/68))
+- **deps:** update third-party non-major dependencies ([0de0590](https://github.com/sneat-co/sneat-ext-contract-template/commit/0de0590))
+- **deps:** update third-party non-major dependencies ([#69](https://github.com/sneat-co/sneat-ext-contract-template/pull/69))
+- **deps:** update sneat-co dependencies to v0.27.60 ([4bd3de2](https://github.com/sneat-co/sneat-ext-contract-template/commit/4bd3de2))
+- **deps:** update sneat-co dependencies to v0.27.60 ([#71](https://github.com/sneat-co/sneat-ext-contract-template/pull/71))
+- **deps:** update sneat-co dependencies to v0.27.62 ([bfafd80](https://github.com/sneat-co/sneat-ext-contract-template/commit/bfafd80))
+- **deps:** update sneat-co dependencies to v0.27.62 ([#72](https://github.com/sneat-co/sneat-ext-contract-template/pull/72))
+- **deps:** update sneat-co dependencies to v0.27.63 ([34d1630](https://github.com/sneat-co/sneat-ext-contract-template/commit/34d1630))
+- **deps:** update sneat-co dependencies to v0.27.63 ([#73](https://github.com/sneat-co/sneat-ext-contract-template/pull/73))
+- **deps:** update sneat-co dependencies to v0.27.64 ([1041de1](https://github.com/sneat-co/sneat-ext-contract-template/commit/1041de1))
+- **deps:** update sneat-co dependencies to v0.27.64 ([#74](https://github.com/sneat-co/sneat-ext-contract-template/pull/74))
+- **deps:** update third-party non-major dependencies ([29ba845](https://github.com/sneat-co/sneat-ext-contract-template/commit/29ba845))
+- **deps:** update third-party non-major dependencies ([#77](https://github.com/sneat-co/sneat-ext-contract-template/pull/77))
+- **security:** patch transitive cross-spawn ([ef4a23e](https://github.com/sneat-co/sneat-ext-contract-template/commit/ef4a23e))
+- **security:** patch transitive cross-spawn ([#70](https://github.com/sneat-co/sneat-ext-contract-template/pull/70))
+
+### ❤️ Thank You
+
+- Alexander Trakhimenok @trakhimenok
+
 ## 0.0.40 (2026-12-07)
 
 ### 🩹 Fixes
