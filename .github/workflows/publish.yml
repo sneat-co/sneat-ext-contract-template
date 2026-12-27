@@ -43,6 +43,10 @@ on:
       - 'frontend/**'
       - '.github/workflows/publish.yml'
 
+concurrency:
+  group: contract-publication
+  cancel-in-progress: false
+
 jobs:
   publish:
     if: ${{ github.event_name != 'workflow_dispatch' || inputs['dist-tag-version'] == '' }}
@@ -71,6 +75,7 @@ jobs:
       # it stops `latest` from ever again regressing below a version that is
       # already live.
       publish-command: >-
+        git fetch --tags origin &&
         pnpm exec nx release ${{ inputs.specifier }} --yes &&
         git push --follow-tags &&
         HIGHEST=$(npm view @sneat/extension-template-contract versions --json | jq -r '.[]' | sort -V | tail -1) &&
