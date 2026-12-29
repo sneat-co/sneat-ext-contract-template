@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@angular/core": "22.3.4",
-    "@sneat/core": "0.27.65",
-    "@sneat/data": "0.27.65",
-    "@sneat/dto": "0.27.65",
-    "@sneat/space-models": "0.27.65",
+    "@sneat/core": "0.27.66",
+    "@sneat/data": "0.27.66",
+    "@sneat/dto": "0.27.66",
+    "@sneat/space-models": "0.27.66",
     "rxjs": "^7.8.2",
     "tslib": "^2.8.1"
   },
