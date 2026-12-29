@@ -1,3 +1,10 @@
+## 0.0.43 (2026-12-29)
+
+### 🩹 Fixes
+
+- **deps:** update sneat-co dependencies to v0.27.66 ([61ca09b](https://github.com/sneat-co/sneat-ext-contract-template/commit/61ca09b))
+- **deps:** update sneat-co dependencies to v0.27.66 ([#86](https://github.com/sneat-co/sneat-ext-contract-template/pull/86))
+
 ## 0.0.42 (2026-12-27)
 
 ### 🩹 Fixes
